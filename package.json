@@ -1,0 +1,20 @@
+{
+  "name": "book-tally-app",
+  "version": "3.0.0",
+  "description": "Academy Book Orders — Daily book management & tracking",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "node backend/index.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "lint": "cd frontend && npm run lint",
+    "test": "cd backend && npm test"
+  },
+  "keywords": ["book-tracking", "academy", "orders", "tally"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
